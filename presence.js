@@ -44,7 +44,7 @@ const DEFAULT_CONFIG = {
     },
     idle: {
       details: 'Blender {version}',
-      state: 'Untitled',
+      state: 'Parametric topology synthesis',
       smallImageText: '',
     },
     appClosed: {
@@ -472,7 +472,7 @@ function buildActivity(snapshot, cfg, daemonStartMs) {
   const hideProject = Boolean(cfg.privacy && cfg.privacy.hideProjectName);
   const vars = {
     version: snapshot.version || '',
-    project: hideProject ? 'a .blend project' : snapshot.projectName || 'Untitled',
+    project: hideProject ? 'active assembly' : snapshot.projectName || 'active assembly',
     fileSize: hideProject ? '' : snapshot.fileSize || '',
   };
 
