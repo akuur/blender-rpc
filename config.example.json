@@ -1,0 +1,43 @@
+{
+  "discord": {
+    "appId": "",
+    "largeImageKey": "blender",
+    "largeImageText": "Blender {version}",
+    "smallImageKey": "",
+    "smallImageText": "",
+    "buttons": []
+  },
+  "pollIntervalMs": 5000,
+  "activityType": 0,
+  "includeBackground": false,
+  "showWhenIdle": false,
+  "timestampMode": "process-start",
+  "privacy": {
+    "hideProjectName": false
+  },
+  "blender": {
+    "configDir": "~/.config/blender"
+  },
+  "templates": {
+    "editing": {
+      "details": "Editing {project}",
+      "state": "Blender {version} · {fileSize}",
+      "smallImageText": "Blender {version}"
+    },
+    "rendering": {
+      "details": "Rendering {project}",
+      "state": "Blender {version}",
+      "smallImageText": "Rendering"
+    },
+    "idle": {
+      "details": "Blender {version}",
+      "state": "Untitled",
+      "smallImageText": ""
+    },
+    "appClosed": {
+      "details": "Blender",
+      "state": "Not running",
+      "smallImageText": ""
+    }
+  }
+}
