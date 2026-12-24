@@ -44,7 +44,7 @@ const DEFAULT_CONFIG = {
     },
     idle: {
       details: 'Blender {version}',
-      state: 'Parametric topology synthesis',
+      state: 'Parametric 3D modeling',
       smallImageText: '',
     },
     appClosed: {
